@@ -1,0 +1,45 @@
+[
+  {
+    "rank": 1,
+    "full_name": "anthropics/skills",
+    "url": "https://github.com/anthropics/skills",
+    "focus": "Agent Skills",
+    "description": "Reference collection for building and using skill-based AI assistant workflows."
+  },
+  {
+    "rank": 2,
+    "full_name": "ComposioHQ/awesome-claude-skills",
+    "url": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "focus": "Claude Skills",
+    "description": "Community-maintained list of Claude skills and examples."
+  },
+  {
+    "rank": 3,
+    "full_name": "VoltAgent/awesome-openclaw-skills",
+    "url": "https://github.com/VoltAgent/awesome-openclaw-skills",
+    "focus": "OpenClaw Skills",
+    "description": "Collection of skills for OpenClaw-style agent workflows."
+  },
+  {
+    "rank": 4,
+    "full_name": "hesreallyhim/awesome-claude-code",
+    "url": "https://github.com/hesreallyhim/awesome-claude-code",
+    "focus": "Claude Code",
+    "description": "Broad Claude Code ecosystem list, including skills, commands, hooks, and workflows."
+  },
+  {
+    "rank": 5,
+    "full_name": "sickn33/antigravity-awesome-skills",
+    "url": "https://github.com/sickn33/antigravity-awesome-skills",
+    "focus": "Agent Skills",
+    "description": "Installable skill collection covering Claude, Codex, Cursor, Gemini, and related tools."
+  },
+  {
+    "rank": 6,
+    "full_name": "github/awesome-copilot",
+    "url": "https://github.com/github/awesome-copilot",
+    "focus": "Copilot Instructions",
+    "description": "Official GitHub collection of Copilot instructions, agents, and reusable configuration."
+  }
+]
+
